@@ -1,0 +1,6 @@
+S001,John Doe,Python,78
+S002,Jane Smith,Python,45
+S003,Alice Johnson,Java,92
+S004,Bob Brown,Python,67
+S005,Charlie Davis,C++,38
+S006,Diana Evans,Python,85
